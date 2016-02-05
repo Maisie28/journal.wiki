@@ -36,6 +36,10 @@ My ideas for animated people cards include:
 <li>Using a picture of me holding a camera.  When the user hovers over the image, then it flashes as if a camera flash went off.</li>
 </ol>
 </p>
+<p>
+February 4, 2015
+In class now, working through git/github! :)
+</p>
 
 </div><!--journal-->
 </body>
