@@ -31,7 +31,7 @@ In terms of to dos, I need some help getting started on coding the project, whic
 
 I hope I'll be able to click on the mermaids and that pop ups will appear.  If possible, I would love for a video animation to also play.
 
-3)What materials do you still need to post to your Github?
+**3)What materials do you still need to post to your Github?**
 
 I need to post a description of the work I did on my website project.  I also need to make serious progress on my mermaid project.
 
