@@ -17,6 +17,34 @@ img {
 <div id="journal">
 <h1>Maisie's DGMD Journal</h1>
 
+<section id="April 21">
+
+**1) What do you still have to finish?**
+
+I have more or less finished my website project: mediabymaisie.com.  I applied for a trademark and business license in Mass. (Very exciting!)
+
+The other project I'm working on is an interactive map of mermaid lore across the world.  I have collected descriptions and pictures of 45 mermaids.  I also have a large nautical map and mermaid icon (jpgs).  The mermaid icon will be displayed across the map in the 45 locations where the mermaids are located.  When a user clicks on each one, a pop up will appear providing info on the local mermaid myth.
+
+In terms of to dos, I need some help getting started on coding the project, which is huge and I'm a little embarrassed I don't have more done. :/
+
+**2) What do you hope your final demo will look like?**
+
+I hope I'll be able to click on the mermaids and that pop ups will appear.  If possible, I would love for a video animation to also play.
+
+3)What materials do you still need to post to your Github?
+
+I need to post a description of the work I did on my website project.  I also need to make serious progress on my mermaid project.
+
+
+<h2>February 3: musings on Maisie's /people card</h2>
+
+<p>In brainstorming about my people card, I came up with a list of my favorite hobbies:
+<ul>
+<li>running</li>
+<li>cooking vegetarian food</li>
+<li>taking pictures</li>
+</ul>
+</p>
 <section id="feb3">
 <h2>February 3: musings on Maisie's /people card</h2>
 
